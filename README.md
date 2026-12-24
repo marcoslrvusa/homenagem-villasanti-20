@@ -13,4 +13,4 @@ Para assistir no celular: **https://marcoslrvusa.github.io/homenagem-villasanti-
 
 ## Créditos
 
-Fotos: Lucas Uebel / Grêmio FBPA. Imagens e entrevistas: Grêmio TV (canal oficial). Músicas: Mixkit; o trecho de arpa paraguaia foi composto para o vídeo. A narração é voz sintética; a voz de Villasanti é a original das entrevistas. Homenagem de torcedor, sem vínculo oficial com o Grêmio ou com o atleta. Os direitos de fotos e imagens são dos seus titulares.
+Fotos: Lucas Uebel / Grêmio FBPA. Imagens e entrevistas: Grêmio TV (canal oficial). Gol em La Paz: CONMEBOL Sul-Americana (canal oficial). Músicas: Mixkit; o trecho de arpa paraguaia foi composto para o vídeo. A narração é voz sintética; a voz de Villasanti é a original das entrevistas. Homenagem de torcedor, sem vínculo oficial com o Grêmio ou com o atleta. Os direitos de fotos e imagens são dos seus titulares.
